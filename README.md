@@ -34,9 +34,9 @@
 <div align="center">
 
 <!-- year progress start -->
-⏳ Year progress { ███████████████████████████▁▁▁ } 91.31 %
+⏳ Year progress { ███████████████████████████▁▁▁ } 91.52 %
 
-⏰ Updated on Monday, November 30, 2026 at 15:05:24 GMT+8
+⏰ Updated on Tuesday, December 1, 2026 at 09:26:43 GMT+8
 <!-- year progress end -->
 
 ---

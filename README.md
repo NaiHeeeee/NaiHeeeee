@@ -174,23 +174,23 @@ Python        1 hr 31 mins          🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
 <table>
   <tr>
     <td>💻 Wallpaper Engine</td>
-    <td>🕘 37925 hrs 39 mins</td>
+    <td>🕘 37935 hrs 40 mins</td>
   </tr>
   <tr>
     <td>🍊 魔女的夜宴</td>
-    <td>🕘 20857 hrs 23 mins</td>
+    <td>🕘 20867 hrs 38 mins</td>
   </tr>
   <tr>
     <td>🍊 Riddle Joker</td>
-    <td>🕘 20835 hrs 15 mins</td>
+    <td>🕘 20845 hrs 30 mins</td>
   </tr>
   <tr>
     <td>🍊 Cafe Stella</td>
-    <td>🕘 20834 hrs 16 mins</td>
+    <td>🕘 20844 hrs 31 mins</td>
   </tr>
   <tr>
     <td>🍊 Senren＊Banka</td>
-    <td>🕘 20804 hrs 34 mins</td>
+    <td>🕘 20814 hrs 49 mins</td>
   </tr>
 </table>
 <!-- Powered by https://github.com/NaiHeeeee/steam-box . -->

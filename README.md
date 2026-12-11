@@ -174,23 +174,23 @@ Vue          1 hr 1 min            🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 <table>
   <tr>
     <td>💻 Wallpaper Engine</td>
-    <td>🕘 38060 hrs 35 mins</td>
+    <td>🕘 38080 hrs 15 mins</td>
   </tr>
   <tr>
     <td>🍊 魔女的夜宴</td>
-    <td>🕘 20993 hrs 0 mins</td>
+    <td>🕘 21012 hrs 40 mins</td>
   </tr>
   <tr>
     <td>🍊 Riddle Joker</td>
-    <td>🕘 20970 hrs 52 mins</td>
+    <td>🕘 20990 hrs 32 mins</td>
   </tr>
   <tr>
     <td>🍊 Cafe Stella</td>
-    <td>🕘 20969 hrs 52 mins</td>
+    <td>🕘 20989 hrs 33 mins</td>
   </tr>
   <tr>
     <td>🍊 Senren＊Banka</td>
-    <td>🕘 20940 hrs 10 mins</td>
+    <td>🕘 20959 hrs 50 mins</td>
   </tr>
 </table>
 <!-- Powered by https://github.com/NaiHeeeee/steam-box . -->

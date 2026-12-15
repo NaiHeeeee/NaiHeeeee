@@ -36,7 +36,7 @@
 <!-- year progress start -->
 ⏳ Year progress { ████████████████████████████▁▁ } 95.45 %
 
-⏰ Updated on Tuesday, December 15, 2026 at 17:45:07 GMT+8
+⏰ Updated on Tuesday, December 15, 2026 at 17:45:08 GMT+8
 <!-- year progress end -->
 
 ---
@@ -95,18 +95,6 @@
 
 <div align="center" >
 <!--START_SECTION:waka-->
-
-```rust
-From: 06 December 2026 - To: 13 December 2026
-
-Total Time: 10 hrs 12 mins
-
-Markdown     4 hrs 1 min           🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   11.77 %
-JavaScript   1 hr 55 mins          🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   05.64 %
-JSON         1 hr 46 mins          🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   05.18 %
-YAML         1 hr 14 mins          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   03.65 %
-Python       21 mins               🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   01.03 %
-```
 
 <!--END_SECTION:waka-->
 </div>

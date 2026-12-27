@@ -2,31 +2,71 @@ name: Update Year Progress
 
 on:
   schedule:
-    # run automatically every 6 hours
-    - cron: '0 0/6 * * *'
+    # 北京时间每 6 小时更新，元旦零点后另补跑一次。
+    - cron: '0 0,6,12,18 * * *'
+      timezone: Asia/Shanghai
+    - cron: '11 0 1 1 *'
+      timezone: Asia/Shanghai
   workflow_dispatch:
+  push:
+    paths:
+      - year_progress.js
+      - test/year_progress.test.js
+      - .github/workflows/year_progress.yml
+  pull_request:
+    paths:
+      - year_progress.js
+      - test/year_progress.test.js
+      - .github/workflows/year_progress.yml
+
+permissions:
+  contents: read
 
 jobs:
-  year_progress:
-    if: ${{ github.actor != 'NaiHeBot' }}
+  test:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24.x'
+          package-manager-cache: false
+      - name: Test year progress
+        run: node --test test/year_progress.test.js
+
+  year_progress:
+    needs: test
+    if: >-
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') &&
+      github.ref == 'refs/heads/main' && github.actor != 'NaiHeBot'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: year-progress-main
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
         with:
           token: ${{ secrets.NAIHEBOT_GITHUB_TOKEN }}
-      - name: Use Node.js
-        uses: actions/setup-node@v4
+          fetch-depth: 0
+      - uses: actions/setup-node@v6
         with:
-          node-version: '20.x'
-      - name: Update README.md
+          node-version: '24.x'
+          package-manager-cache: false
+      - name: Update both READMEs
+        run: node year_progress.js
+      - name: Commit and push README changes
+        shell: bash
         run: |
-          node year_progress.js
-      - name: Commit and push
-        run: |-
-          git config --global user.email "naiheeee6@gmail.com" && git config --global user.name "NaiHeBot"
-          git diff
-          git add -A
-          git commit -m ":memo: Update Profile (Year Progress)" || echo "No changes to commit"
-          git pull --rebase
-          git push
+          set -euo pipefail
+          git add -- README.md template/README-eta.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git config user.email "naiheeee6@gmail.com"
+          git config user.name "NaiHeBot"
+          git commit -m ":memo: Update Profile (Year Progress)"
+          git pull --rebase origin main
+          git push origin HEAD:main

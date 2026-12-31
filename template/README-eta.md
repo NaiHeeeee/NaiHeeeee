@@ -162,23 +162,23 @@
 <table>
   <tr>
     <td>💻 Wallpaper Engine</td>
-    <td>🕘 38537 hrs 9 mins</td>
+    <td>🕘 38546 hrs 40 mins</td>
   </tr>
   <tr>
     <td>🍊 魔女的夜宴</td>
-    <td>🕘 21462 hrs 50 mins</td>
+    <td>🕘 21472 hrs 45 mins</td>
   </tr>
   <tr>
     <td>🍊 Riddle Joker</td>
-    <td>🕘 21440 hrs 42 mins</td>
+    <td>🕘 21450 hrs 37 mins</td>
   </tr>
   <tr>
     <td>🍊 Cafe Stella</td>
-    <td>🕘 21439 hrs 42 mins</td>
+    <td>🕘 21449 hrs 37 mins</td>
   </tr>
   <tr>
     <td>🍊 Senren＊Banka</td>
-    <td>🕘 21410 hrs 0 mins</td>
+    <td>🕘 21419 hrs 55 mins</td>
   </tr>
 </table>
 <!-- Powered by https://github.com/NaiHeeeee/steam-box . -->
